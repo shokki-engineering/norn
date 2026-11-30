@@ -23,8 +23,8 @@ iceoryx2 = { workspace = true }
 # Never imported. iceoryx2 asks for these as `^0.10.0`; pinning them keeps them
 # at the release whose build scripts xtask audited (xtask/src/iceoryx2.rs),
 # whatever `cargo update` finds.
-iceoryx2-pal-posix = "=0.10.0"
-iceoryx2-pal-os-api = "=0.10.0"
+iceoryx2-pal-posix = "=0.10.1"
+iceoryx2-pal-os-api = "=0.10.1"
 
 [dev-dependencies]
 norn-ipc = { path = "../ipc" }
